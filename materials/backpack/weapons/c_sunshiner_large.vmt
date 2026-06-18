@@ -1,0 +1,5 @@
+"UnlitGeneric"
+{
+	"$basetexture"		"backpack/weapons/c_sunshiner_large"
+	"$translucent"		"1"
+}

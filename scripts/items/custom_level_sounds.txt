@@ -1,0 +1,163 @@
+//     ____  __  _________________  ________  ______   ________  _________________  __  ___   _       ___________    ____  ____  _   _______
+//    / __ \/ / / / ___/_  __/ __ )/ ____/ / /_  __/  / ____/ / / / ___/_  __/ __ \/  |/  /  | |     / / ____/   |  / __ \/ __ \/ | / / ___/
+//   / /_/ / / / /\__ \ / / / __  / __/ / /   / /    / /   / / / /\__ \ / / / / / / /|_/ /   | | /| / / __/ / /| | / /_/ / / / /  |/ /\__ \ 
+//  / _, _/ /_/ /___/ // / / /_/ / /___/ /___/ /    / /___/ /_/ /___/ // / / /_/ / /  / /    | |/ |/ / /___/ ___ |/ ____/ /_/ / /|  /___/ / 
+// /_/ |_|\____//____//_/ /_____/_____/_____/_/     \____/\____//____//_/  \____/_/  /_/     |__/|__/_____/_/  |_/_/    \____/_/ |_//____/ 
+//
+
+//------------------------------------------------------------------------------------//
+// ROUGH RIDER
+//------------------------------------------------------------------------------------//
+
+"Weapon_RoughRider.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"		"1.0"
+	"wave"			"weapons/roughrider_shoot.wav"
+}
+"Weapon_RoughRider.SingleCrit"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"		"1.0"
+	"wave"			"weapons/roughrider_shoot_crit.wav"
+}
+//------------------------------------------------------------------------------------//
+// SUN SHINER
+//------------------------------------------------------------------------------------//
+
+"Weapon_SunShiner.Single"	
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"		"1.0"
+	"wave"			"weapons/sunshiner_shoot.wav"
+}
+"Weapon_SunShiner.SingleCrit"	
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"		"1.0"
+	"wave"			"weapons/sunshiner_shoot_crit.wav"
+}
+//------------------------------------------------------------------------------------//
+// BECKER
+//------------------------------------------------------------------------------------//
+
+"Weapon_Becker.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"		"1.0"
+	"wave"			"weapons/becker_shoot.wav"
+}
+"Weapon_Becker.SingleCrit"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"		"1.0"
+	"wave"			"weapons/becker_shoot_crit.wav"
+}
+//------------------------------------------------------------------------------------//
+// QUAD-OFF
+//------------------------------------------------------------------------------------//
+
+"Weapon_QuadOff.Single"	
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"		"1.0"
+	"wave"			"weapons/quadoff_shoot.wav"
+}
+"Weapon_QuadOff.SingleCrit"	
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"		"1.0"
+	"wave"			"weapons/quadoff_shoot_crit.wav"
+}
+//------------------------------------------------------------------------------------//
+// KILLA-KAN
+//------------------------------------------------------------------------------------//
+
+"Weapon_KillaKan.Single"	
+{
+	"channel"		"CHAN_STATIC"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"		"1.0"
+	"wave"			"weapons/killakan_shoot.wav"
+}
+"Weapon_KillaKan.SingleCrit"	
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"		"1.0"
+	"wave"			"weapons/killakan_shoot_crit.wav"
+}
+//------------------------------------------------------------------------------------//
+// CONDIMENT CANNON
+//------------------------------------------------------------------------------------//
+
+"Weapon_Condiment.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"		"1.0"
+	"rndwave"
+	{
+		"wave"		"weapons/condiment_cannon/condiment_shoot.wav"
+	}
+}
+"Weapon_Condiment.SingleCrit"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"		"1.0"
+	"rndwave"
+	{
+		"wave"		"weapons/condiment_cannon/condiment_shoot_crit.wav"
+	}
+}
+//------------------------------------------------------------------------------------//
+// GAMBIT
+//------------------------------------------------------------------------------------//
+
+"Weapon_Gambit.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"		"1.0"
+	"rndwave"
+	{
+		"wave"		"weapons/failed_pistol/failed_pistol_shoot.wav"
+	}
+}
+"Weapon_Gambit.SingleCrit"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"		"1.0"
+	"rndwave"
+	{
+		"wave"		"weapons/failed_pistol/failed_pistol_shoot_crit.wav"
+	}
+}
+//------------------------------------------------------------------------------------//
+// GATOR'S GAT
+//------------------------------------------------------------------------------------//
+
+"Weapon_GatorsGat.Single"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	
+	"wave"			"weapons/gatorsgat_fire.wav"
+}
+"Weapon_GatorsGat.SingleCrit"
+{
+	"channel"		"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+
+	"wave"			"weapons/gatorsgat_crit.wav"
+}
