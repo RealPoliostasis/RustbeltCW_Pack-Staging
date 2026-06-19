@@ -161,3 +161,42 @@
 
 	"wave"			"weapons/gatorsgat_crit.wav"
 }
+//------------------------------------------------------------------------------------//
+// VLADISLAVA
+//------------------------------------------------------------------------------------//
+
+"Weapon_Vladislava.Fire"	
+{
+	"channel"	"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"	"1.0"
+	"wave"		")weapons/vladislava_shoot_loop.wav"
+}
+"Weapon_Vladislava.FireCrit"	
+{
+	"channel"	"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"	"1.0"
+	"wave"		")weapons/vladislava_shoot_loop_crit.wav"
+}
+"Weapon_Vladislava.Spin"	
+{
+	"channel"	"CHAN_ITEM"
+	"soundlevel"	"SNDLVL_NORM"
+	"volume"	"1.0"
+	"wave"		")weapons/vladislava_loop.wav"
+}
+"Weapon_Vladislava.WindUp"	
+{
+	"channel"	"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"	"1.0"
+	"wave"		")weapons/vladislava_spinup.wav"
+}
+"Weapon_Vladislava.WindDown"	
+{
+	"channel"	"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"	"1.0"
+	"wave"		")weapons/vladislava_spindown.wav"
+}

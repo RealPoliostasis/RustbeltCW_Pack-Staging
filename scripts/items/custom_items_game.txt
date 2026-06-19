@@ -519,7 +519,7 @@
 			"propername"				"1"
 			"item_name"					"Ancestor"
 			"item_type_name"			"#TF_Weapon_Minigun"
-			"item_description"			""
+			"item_description"			"My ancestors from mother russia would be proud..."
 			"item_logname"				""
 			"item_iconname"				""
 
@@ -536,41 +536,46 @@
 			}
 			"attributes"
 			{
-				"bullets destroy"
+				"weapon spread bonus"
+				{
+					"attribute_class" 	"mult_spread_scale"
+					"value" 			"0.8"
+				}
+				"ancestor positives"
 				{
 					"attribute_class"	"DISPLAY_ONLY"
-					"value"				"1" 
+					"value" 			"4"
 				}
-				"accuracy scales damage"
+				"ancestor negatives"
 				{
-					"attribute_class"	"accuracy_scales_damage"
-					"value" 			"1.5"
-				}
-				"minigun spinup time increased"
-				{
-					"attribute_class"	"mult_minigun_spinup_time"
-					"value" "1.25"
-				}
-				"dmg taken from blast increased"
-				{
-					"attribute_class" 	"mult_dmgtaken_from_explosions"
-					"value" 			"1.25"
+					"attribute_class"	"DISPLAY_ONLY"
+					"value" 			"4"
 				}
 				"aiming movespeed decreased"
 				{
 					"attribute_class"	"mult_player_aiming_movespeed"
 					"value" "0.75"
 				}
-				"hidden separator"		"1"
-				"attack projectiles"
+				"minigun spinup time increased"
 				{
-					"attribute_class"	"attack_projectiles"
-					"value"				"3" 
+					"attribute_class"	"mult_minigun_spinup_time"
+					"value" "1.25"
 				}
-				"accuracy scales damage"
+				"ancestor credit"
 				{
-					"attribute_class"	"accuracy_scales_damage"
-					"value" 			"5"
+					"attribute_class"	"DISPLAY_ONLY"
+					"value"				"1"
+				}
+				"hidden separator"		"1"
+				"mod sustained fire accuracy"
+				{
+					"attribute_class" 	"mod_sustained_fire_accuracy"
+					"value" 			"3 15"
+				}
+				"mod sustained fire damage"
+				{
+					"attribute_class"	"mod_sustained_fire_damage"
+					"value" 			"3 15"
 				}
 			}
 			"visuals"
@@ -585,6 +590,336 @@
 			}
 			"mouse_pressed_sound"		"ui/item_heavy_gun_pickup.wav"
 			"drop_sound"				"ui/item_heavy_gun_drop.wav"
+		}
+		"1051" //BULLETPROOF BATTERY
+		{
+			"name"						"BULLETPROOF BATTERY"
+			"item_class"				"tf_weapon_minigun"
+			"item_slot"					"primary"
+
+			"propername"				"1"
+			"item_name"					"Bulletproof Battery"
+			"item_type_name"			"#TF_Weapon_Minigun"
+			"item_description"			"No baby enemy bullets can withstand this!"
+			"item_logname"				""
+			"item_iconname"				""
+
+			"image_inventory" 			"backpack/weapons/c_bulletproofbattery"
+			"model_player" 				"models/weapons/c_bulletproofbattery/c_bulletproofbattery.mdl"
+			"attach_to_hands"			"1"
+			"used_by_classes"
+			{
+				"heavy" 	"primary"
+			}
+			"static_attrs"
+			{
+				"min_viewmodel_offset"	"10 0 -10"
+			}
+			"attributes"
+			{
+				"fire rate bonus with reduced health"
+				{
+					"attribute_class"	"mult_postfiredelay_with_reduced_health"
+					"value"				"0.35"
+				}
+				"bulletproof battery positives"
+				{
+					"attribute_class"	"DISPLAY_ONLY"
+					"value"				"1"
+				}
+				"panic_attack_negative"
+				{
+					"attribute_class" 	"panic_attack_negative"
+					"value" 			"1.5"
+				}
+				"aiming movespeed decreased"
+				{
+					"attribute_class"	"mult_player_aiming_movespeed"
+					"value" 			"0.5"
+				}
+				"minigun spinup time increased"
+				{
+					"attribute_class"	"mult_minigun_spinup_time"
+					"value" 			"1.5"
+				}
+				"bulletproof battery credit"
+				{
+					"attribute_class"	"DISPLAY_ONLY"
+					"value"				"1"
+				}
+				"hidden separator"		"1"
+				"spunup_damage_resistance"
+				{
+					"attribute_class"	"spunup_damage_resistance"
+					"value"				"0.25"
+				}
+				"aiming knockback resistance"
+				{
+					"attribute_class"	"mult_aiming_knockback_resistance"
+					"value"				"0"
+				}
+			}
+			"visuals"
+			{
+				"sound_reload"			"Weapon_Gatling.Reload"
+				"sound_empty"			"Weapon_Gatling.ClipEmpty"
+				"sound_double_shot"		"Weapon_Gatling.Fire"
+				"sound_special1"		"Weapon_Gatling.WindUp"
+				"sound_special2"		"Weapon_Gatling.WindDown"
+				"sound_special3"		"Weapon_Gatling.Spin"
+				"sound_burst"			"Weapon_Gatling.FireCrit"
+			}
+			"mouse_pressed_sound"		"ui/item_heavy_gun_pickup.wav"
+			"drop_sound"				"ui/item_heavy_gun_drop.wav"
+		}
+		"1052" //PERFORATOR
+		{
+			"name"						"PERFORATOR"
+			"item_class"				"tf_weapon_minigun"
+			"item_slot"					"primary"
+
+			"propername"				"1"
+			"item_name"					"Perforator"
+			"item_type_name"			"#TF_Weapon_Minigun"
+			"item_description"			"Professional nail equipment is not so easy to get"
+			"item_logname"				""
+			"item_iconname"				""
+
+			"image_inventory" 			"backpack/weapons/c_perforator"
+			"model_player" 				"models/weapons/c_perforator/c_perforator.mdl"
+			"attach_to_hands"			"1"
+			"used_by_classes"
+			{
+				"heavy" 	"primary"
+			}
+			"static_attrs"
+			{
+				"min_viewmodel_offset"	"10 0 -10"
+			}
+			"attributes"
+			{
+				"perforator positive"
+				{
+					"attribute_class"	"DISPLAY_ONLY"
+					"value"				"1" 
+				}
+				"damage penalty"
+				{
+					"attribute_class" 	"mult_dmg"
+					"value" 			"0.5"
+				}
+				"perforator credit"
+				{
+					"attribute_class"	"DISPLAY_ONLY"
+					"value"				"1"
+				}
+				"hidden separator"		"1"
+				"override projectile type"
+				{
+					"attribute_class" 	"override_projectile_type"
+					"value" 			"31"
+				}
+				"slow enemy on hit"
+				{
+					"attribute_class" 	"mult_onhit_enemyspeed"
+					"value" 			"1"
+				}
+				"custom projectile origin offset"
+				{
+					"attribute_class" 	"custom_projectile_origin_offset"
+					"value" 			"65, 5, -28"
+				}
+				"custom rampup"
+				{
+					"attribute_class"	"mod_custom_rampup"
+					"value" 			"1.5"
+				}
+				"mod projectiles per shot"	
+				{
+					"attribute_class"	"mod_projectiles_per_shot"
+					"value" 			"4"
+				}
+			}
+			"visuals"
+			{
+				"sound_reload" 			"Weapon_Minifun.Reload"
+				"sound_empty" 			"Weapon_Minifun.ClipEmpty"
+				"sound_double_shot" 	"Weapon_Minifun.Fire"
+				"sound_special1" 		"Weapon_Minifun.WindUp"
+				"sound_special2" 		"Weapon_Minifun.WindDown"
+				"sound_special3" 		"Weapon_Minifun.Spin"
+				"sound_burst" 			"Weapon_Minifun.FireCrit"
+			}
+			"mouse_pressed_sound"		"ui/item_heavy_gun_pickup.wav"
+			"drop_sound"				"ui/item_heavy_gun_drop.wav"
+		}
+		"1053" //BASTION BORER
+		{
+			"name"						"BASTION BORER"
+			"item_class"				"tf_weapon_minigun"
+			"item_slot"					"primary"
+
+			"propername"				"1"
+			"item_name"					"Bastion Borer"
+			"item_type_name"			"#TF_Weapon_Minigun"
+			"item_description"			"Heavy took aiming classes so you can't outsmart bullet!"
+			"item_logname"				""
+			"item_iconname"				""
+
+			"image_inventory" 			"backpack/weapons/c_bastionborer"
+			"model_player" 				"models/weapons/c_bastionborer/c_bastionborer.mdl"
+			"attach_to_hands"			"1"
+			"used_by_classes"
+			{
+				"heavy" 	"primary"
+			}
+			"static_attrs"
+			{
+				"min_viewmodel_offset"	"10 0 -10"
+			}
+			"attributes"
+			{
+				"minigun no spin sounds"
+				{
+					"attribute_class"	"minigun_no_spin_sounds"
+					"value" "1"
+				}
+				"bastion borer positive"
+				{
+					"attribute_class"	"DISPLAY_ONLY"
+					"value" 			"2"
+				}
+				"weapon spread bonus"
+				{
+					"attribute_class"	"mult_spread_scale"
+					"value"	"0.5"
+				}
+				"minigun spinup time decreased"
+				{
+					"attribute_class"	"mult_minigun_spinup_time"
+					"value" "0.8"
+				}
+				"bullets per shot penalty"
+				{
+					"attribute_class"	"mult_bullets_per_shot"
+					"value"				"0.5"
+				}
+				"fire rate penalty"
+				{
+					"attribute_class"	"mult_postfiredelay"
+					"value"	"1.25"
+				}
+				"bastion borer credit"
+				{
+					"attribute_class"	"DISPLAY_ONLY"
+					"value"				"1"
+				}
+				"hidden separator"		"1"
+				"accuracy scales damage"
+				{
+					"attribute_class"	"accuracy_scales_damage"
+					"value" 			"2"
+				}
+			}
+			"visuals"
+			{
+				"sound_double_shot" 	"Dragon_Minigun.Fire"
+				"sound_special1" 		"Weapon_Tomislav.WindUp"
+				"sound_special2" 		"Weapon_Tomislav.WindDown"
+				"sound_special3" 		"Dragon_Minigun.Spin"
+				"sound_burst" 			"Dragon_Minigun.FireCrit"
+			}
+			"mouse_pressed_sound" 		"ui/item_heavy_gun_pickup.wav"
+			"drop_sound" 				"ui/item_heavy_gun_drop.wav"
+		}
+		"1054" //VLADISLAVA
+		{
+			"name"						"VLADISLAVA"
+			"item_class"				"tf_weapon_minigun"
+			"item_slot"					"primary"
+
+			"propername"				"1"
+			"item_name"					"Vladislava"
+			"item_type_name"			"#TF_Weapon_Minigun"
+			"item_description"			"Speed... is nice"
+			"item_logname"				""
+			"item_iconname"				""
+
+			"image_inventory" 			"backpack/weapons/c_vladislava"
+			"model_player" 				"models/weapons/c_vladislava/c_vladislava.mdl"
+			"attach_to_hands"			"1"
+			"used_by_classes"
+			{
+				"heavy" 	"primary"
+			}
+			"static_attrs"
+			{
+				"min_viewmodel_offset"	"10 0 -10"
+			}
+			"attributes"
+			{
+				"ring of fire while aiming"
+				{
+					"attribute_class"	"ring_of_fire_while_aiming"
+					"value" 			"12"
+				}
+				"minigun deployed crouchwalk"
+				{
+					"attribute_class"	"minigun_deployed_crouchwalk"
+			    	"value"				"1"
+				}
+				"minicrit vs burning player"											
+				{
+					"attribute_class"	"or_minicrit_vs_playercond_burning"
+					"value"				"1"
+				}
+				"aiming movespeed increased"											
+				{
+					"attribute_class"	"mult_player_aiming_movespeed"
+					"value"				"2"
+				}
+				"damage force increase"
+				{
+					"attribute_class"	"damage_force_reduction"
+					"value"				"2"
+				}
+				"vladislava negative"
+				{
+					"attribute_class" 	"DISPLAY_ONLY"
+					"value" 			"1"
+				}
+				"bullets per shot penalty"
+				{
+					"attribute_class"	"mult_bullets_per_shot"
+					"value"				"0.75"
+				}
+				"vladislava credit"
+				{
+					"attribute_class"	"DISPLAY_ONLY"
+					"value"				"1"
+				}
+				"hidden separator"		"1"
+				"uses ammo while aiming"
+				{
+					"attribute_class" 	"uses_ammo_while_aiming"
+					"value" 			"4"
+				}
+				"minigun spinup time decreased"
+				{
+					"attribute_class"	"mult_minigun_spinup_time"
+					"value"				"0.95"
+				}
+			}
+			"visuals"
+			{
+				"sound_double_shot" 	"Weapon_Vladislava.Fire"
+				"sound_special1" 		"Weapon_Vladislava.WindUp"
+				"sound_special2" 		"Weapon_Vladislava.WindDown"
+				"sound_special3" 		"Weapon_Vladislava.Spin"
+				"sound_burst" 			"Weapon_Vladislava.FireCrit"
+			}
+			"mouse_pressed_sound" 		"ui/item_heavy_gun_pickup.wav"
+			"drop_sound" 				"ui/item_heavy_gun_drop.wav"
 		}
 
 		//////////////
@@ -709,10 +1044,81 @@ Clipsize increase on kill (Up to 8)
 		}
 		"7013"
 		{
-			"name"	                "bullets destroy"
-			"description_string"	"Bullets destroy rockets and grenades"
+			"name"	                "ancestor positives"
+			"description_string"	"Sustained fire increases damage up to +200% damage"
 			"description_format"	"value_is_additive"
 			"effect_type"	        "positive"
+		}
+		"7014"
+		{
+			"name"	                "ancestor negatives"
+			"description_string"	"Sustained fire makes the gun up to 200% inaccurate"
+			"description_format"	"value_is_additive"
+			"effect_type"	        "negative"
+		}
+		"7015"
+		{
+			"name"	                "vladislava negative"
+			"description_string"	"Consumes 4 ammo per second while spun up"
+			"description_format"	"value_is_additive"
+			"effect_type"	        "negative"
+		}
+		"7016"
+		{
+			"name"	                "bastion borer positive"
+			"description_string"	"Chain accurate hits for up to +100% damage"
+			"description_format"	"value_is_additive"
+			"effect_type"	        "positive"
+		}
+		"7017"
+		{
+			"name"	                "perforator positive"
+			"description_string"	"Fires high speed nails that slow enemies on hit"
+			"description_format"	"value_is_additive"
+			"effect_type"	        "positive"
+		}
+		"7018"
+		{
+			"name"	                "bulletproof battery positives"
+			"description_string"	"Full knockback immunity while revved
+75% damage resistance below 50% health while revved"
+			"description_format"	"value_is_additive"
+			"effect_type"	        "positive"
+		}
+		"7019"
+		{
+			"name"					"vladislava credit"
+			"description_string"	"Model by: Haau, kibbleknight"
+			"description_format"	"value_is_additive"
+			"custom_color"			"112 176 74 255"
+		}
+		"7020"
+		{
+			"name"					"bastion borer credit"
+			"description_string"	"Model by: Griefyn"
+			"description_format"	"value_is_additive"
+			"custom_color"			"112 176 74 255"
+		}
+		"7021"
+		{
+			"name"					"perforator credit"
+			"description_string"	"Model by: Haau, kibbleknight"
+			"description_format"	"value_is_additive"
+			"custom_color"			"112 176 74 255"
+		}
+		"7022"
+		{
+			"name"					"bulletproof battery credit"
+			"description_string"	"Model by: Astute"
+			"description_format"	"value_is_additive"
+			"custom_color"			"112 176 74 255"
+		}
+		"7023"
+		{
+			"name"					"ancestor credit"
+			"description_string"	"Model by: Ducksink"
+			"description_format"	"value_is_additive"
+			"custom_color"			"112 176 74 255"
 		}
 	}
 }
