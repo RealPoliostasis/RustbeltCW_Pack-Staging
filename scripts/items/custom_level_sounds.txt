@@ -200,3 +200,42 @@
 	"volume"	"1.0"
 	"wave"		")weapons/vladislava_spindown.wav"
 }
+//------------------------------------------------------------------------------------//
+// ANCESTOR
+//------------------------------------------------------------------------------------//
+
+"Weapon_Ancestor.Fire"	
+{
+	"channel"	"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"	"1.0"
+	"wave"		")weapons/ancestor_shoot_loop.wav"
+}
+"Weapon_Ancestor.FireCrit"	
+{
+	"channel"	"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"	"1.0"
+	"wave"		")weapons/ancestor_shoot_loop_crit.wav"
+}
+"Weapon_Ancestor.Spin"	
+{
+	"channel"	"CHAN_ITEM"
+	"soundlevel"	"SNDLVL_NORM"
+	"volume"	"1.0"
+	"wave"		")weapons/ancestor_loop.wav"
+}
+"Weapon_Ancestor.WindUp"	
+{
+	"channel"	"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"	"1.0"
+	"wave"		")weapons/ancestor_spinup.wav"
+}
+"Weapon_Ancestor.WindDown"	
+{
+	"channel"	"CHAN_WEAPON"
+	"soundlevel"	"SNDLVL_94dB"
+	"volume"	"1.0"
+	"wave"		")weapons/ancestor_spindown.wav"
+}
